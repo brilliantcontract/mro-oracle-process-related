@@ -1,0 +1,22 @@
+--------------------------------------------------------
+--  File created - Sunday-August-17-2025   
+--------------------------------------------------------
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\DROPS\DROP.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\TABLES\SUGGESTED_PRODUCTS_RAW.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\TABLES\SUGGESTED_PRODUCTS_RAW_OLD_FORMAT.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\INDEXES\SUGGESTED_PRODUCTS_PK.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\INDEXES\SUGGESTED_PRODUCTS_RAW_PK1.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\SYNONYMS\CONVERT_BRAND_ID_TO_NAME_FN.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\SYNONYMS\RAW_ALTERNATE_PRODUCTS.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\SYNONYMS\RAW_ATTRIBUTES.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\SYNONYMS\RAW_BRANDS.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\SYNONYMS\RAW_CATEGORIES.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\SYNONYMS\RAW_DETAIL_ATTRIBUTES.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\SYNONYMS\RAW_DOCUMENTS.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\SYNONYMS\RAW_PRODUCTS.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\SYNONYMS\RAW_SUGGESTED_PRODUCTS.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\SYNONYMS\RAW_SUPPLIERS.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\SYNONYMS\SPLIT_STRING_FN.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\SYNONYMS\UNIFY_CATALOG_NUMBER_FN.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\CONSTRAINTS\SUGGESTED_PRODUCTS_RAW.sql
+@C:\Users\bob\Documents\contracts\oracle\mro-process-related\schema\CONSTRAINTS\SUGGESTED_PRODUCTS_RAW_OLD_FORMAT.sql
